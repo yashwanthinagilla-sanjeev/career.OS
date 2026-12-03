@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "An AI-powered Career Operating System that turns student career confusion into structured career clarity across discovery, roadmaps, skills, projects, opportunities, identity, and applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
